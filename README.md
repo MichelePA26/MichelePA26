@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Banner JPG caricato nel repository MichelePA26 -->
-  <img src="./assets/banner.jpg" alt="Banner MPA26" width="100%" />
+  <img src="./assets/banner.jpeg" alt="Banner MPA26" width="100%" />
 
   <br/><br/>
 
