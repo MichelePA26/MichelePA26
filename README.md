@@ -1,13 +1,19 @@
 <div align="center">
 
-  <!-- Banner animato con effetto scrittura -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&lines=Ciao%2C+sono+MPA26+%F0%9F%91%8B;Sviluppatore+software+tra+web%2C+codice+e+progetti;Sempre+pronto+a+costruire+qualcosa+di+nuovo" alt="Typing SVG" />
+  <!-- Banner JPG caricato nel repository MichelePA26 -->
+  <img src="./assets/banner.jpg" alt="Banner MPA26" width="100%" />
 
-  <br/>
+  <br/><br/>
 
-  <!-- Badge di stato -->
+  <!-- Riga animata con effetto scrittura -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Applicativi+su+misura+per+semplificare+il+lavoro+in+azienda;Meno+attivita+manuali%2C+piu+automazione+e+chiarezza;Dal+codice+ai+processi+quotidiani+%E2%9A%A1" alt="Typing SVG" />
+
+  <br/><br/>
+
+  <!-- Badge di riepilogo -->
   <img src="https://img.shields.io/badge/Nickname-MPA26-1F6FEB?style=for-the-badge" alt="Nickname" />
-  <img src="https://img.shields.io/badge/Ruolo-Sviluppatore%20Software-2EA043?style=for-the-badge" alt="Ruolo" />
+  <img src="https://img.shields.io/badge/Laurea-Informatica%20%26%20TPS-0EA5E9?style=for-the-badge" alt="Laurea" />
+  <img src="https://img.shields.io/badge/Focus-Automazione%20%26%20Web%20App-2EA043?style=for-the-badge" alt="Focus" />
   <img src="https://img.shields.io/badge/GitHub-MichelePA26-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 </div>
@@ -16,15 +22,15 @@
 
 ## 👨‍💻 Chi sono
 
-Ciao! Sono **MPA26**, uno **sviluppatore software** appassionato di sviluppo web, programmazione e progettazione di soluzioni pratiche. Mi piace lavorare sia sul frontend che sul lato logico e database, trasformando requisiti ed idee in applicazioni funzionanti e curate.
+Ciao! Sono **MPA26**, sviluppatore software **laureato in Informatica e Tecnologie per la Produzione del Software**.
 
-Su GitHub raccolgo progetti universitari/formativi, applicazioni web, esercitazioni e sperimentazioni che mi aiutano a crescere ogni giorno come sviluppatore.
+Mi appassiona realizzare **applicativi pensati per aiutare le aziende nel lavoro di tutti i giorni**, semplificando e velocizzando processi e attività che spesso sono ripetitive o gestite manualmente. Credo molto nella tecnologia concreta: strumenti chiari, affidabili e su misura che fanno risparmiare tempo ed errori.
 
-- 🔭 **Progetto in evidenza:** **PW-VillaSerena-L31** — progetto web/applicativo dedicato a Villa Serena.
-- 🌱 **In continua evoluzione su:** architetture web moderne, TypeScript, Angular, React e gestione database relazionali.
-- 🤝 **Aperto a:** collaborazioni, confronto tecnico, progetti web e nuove sfide di sviluppo.
-- 💬 **Puoi scrivermi per:** sviluppo web, frontend/backend, progetti accademici o idee da realizzare insieme.
-- ⚡ **Filosofia di lavoro:** codice leggibile, struttura ordinata e miglioramento continuo a ogni commit.
+- 🎓 **Formazione:** Laureato in *Informatica e Tecnologie per la Produzione del Software*
+- 🔭 **Progetto in evidenza:** **PW-VillaSerena-L31** — progetto web/applicativo dedicato a Villa Serena
+- ⚙️ **Cosa mi piace costruire:** software gestionale/operativo, web app e soluzioni per automatizzare attività manuali aziendali
+- 🌱 **In continua evoluzione su:** architetture web moderne, TypeScript, Angular, React e gestione database relazionali
+- 🤝 **Aperto a:** collaborazioni, progetti aziendali/web, confronto tecnico e nuove sfide di sviluppo
 
 ---
 
@@ -44,7 +50,7 @@ Su GitHub raccolgo progetti universitari/formativi, applicazioni web, esercitazi
   </a>
 </div>
 
-> *Tutte le tecnologie indicate: Angular, React, C, HTML, CSS, TypeScript, Java, JavaScript, Bootstrap, PHP e MySQL.*
+> *Competenze su Angular, React, C, HTML, CSS, TypeScript, Java, JavaScript, Bootstrap, PHP e MySQL.*
 
 ---
 
@@ -53,7 +59,7 @@ Su GitHub raccolgo progetti universitari/formativi, applicazioni web, esercitazi
 | Progetto | Descrizione | Tecnologie | Link |
 | :--- | :--- | :--- | :--- |
 | **PW-VillaSerena-L31** | Progetto di sviluppo web per la gestione/presentazione di Villa Serena | Web Stack · Database | [Vai al Repository](https://github.com/MichelePA26/PW-VillaSerena-L31) |
-| **[Altro Repository]** | *[Aggiungi qui un secondo progetto quando vuoi]* | `TypeScript` `Angular` / `React` | [Profilo GitHub](https://github.com/MichelePA26) |
+| **[Altro Repository]** | *[Aggiungi qui un secondo progetto o tool aziendale/gestionale]* | `TypeScript` `Angular` / `React` | [Profilo GitHub](https://github.com/MichelePA26) |
 
 ---
 
@@ -87,8 +93,9 @@ Su GitHub raccolgo progetti universitari/formativi, applicazioni web, esercitazi
 ## 🎯 Obiettivi
 
 - [ ] Espandere e rifinire **PW-VillaSerena-L31** e i progetti web correlati
+- [ ] Realizzare nuovi applicativi pratici per snellire flussi e attività manuali in azienda
 - [ ] Consolidare pattern e best practice su **Angular**, **React** e **TypeScript**
-- [ ] Approfondire integrazioni backend e database con **PHP**, **Java** e **MySQL**
+- [ ] Approfondire soluzioni backend e database con **PHP**, **Java** e **MySQL**
 - [x] Configurare il README animato del profilo **MichelePA26** con GitHub Actions e Snake
 
 ---
